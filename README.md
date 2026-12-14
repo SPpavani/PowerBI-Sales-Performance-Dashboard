@@ -1,5 +1,4 @@
 # PowerBI-Sales-Performance-Dashboard
-# Power BI Sales Performance Dashboard
 
 ### Phase-1 Portfolio Project
 
