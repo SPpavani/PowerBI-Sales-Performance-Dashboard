@@ -1,0 +1,29 @@
+-- Phase 1 - Day 1 to Day 5 Practice
+-- Focus: CALCULATE Function
+
+Total Sales = SUM(Sales[SalesAmount])
+
+Sales 2023 = 
+CALCULATE(
+    [Total Sales],
+    YEAR('Date'[Date]) = 2023
+)
+
+Sales Red Color = 
+CALCULATE(
+    [Total Sales],
+    Product[Color] = "Red"
+)
+
+Sales Red 2023 = 
+CALCULATE(
+    [Total Sales],
+    Product[Color] = "Red",
+    YEAR('Date'[Date]) = 2023
+)
+
+Sales Ignoring Color = 
+CALCULATE(
+    [Total Sales],
+    ALL(Product[Color])
+)
